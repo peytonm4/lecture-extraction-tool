@@ -1,0 +1,11 @@
+node_modules/
+Inbound/
+Outbound/
+/tmp/
+*.pdf
+*.pptx
+*.docx
+.DS_Store
+FilterFigures/
+**/__pycache__/
+*.pyc
